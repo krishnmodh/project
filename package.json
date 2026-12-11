@@ -1,0 +1,16 @@
+{
+  "name": "marketpulse-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MarketPulse - AI-Powered B2B Sales & Marketing Intelligence Platform (MERN Modular Monolith)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install && npm --prefix demo-website install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:demo": "npm --prefix demo-website run dev",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend test",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:demo": "npm --prefix demo-website run build"
+  }
+}

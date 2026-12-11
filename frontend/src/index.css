@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+
+  button,
+  [role="button"],
+  a {
+    cursor: pointer;
+  }
+}
+
+/* Native <dialog> scroll-chaining containment per modern-web-guidance */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-height: min(90dvh, 820px);
+  width: min(94vw, 640px);
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  padding: 0;
+  box-shadow: 0 25px 50px -12px rgb(15 23 42 / 0.25);
+}
+
+dialog::backdrop {
+  background: rgb(15 23 42 / 0.55);
+  backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
